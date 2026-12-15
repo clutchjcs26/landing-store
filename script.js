@@ -5,7 +5,7 @@ const PRODUCTS = [
     { id: "work-laptop", cat: "laptops", badge: "Trabalho & Estudos", name: "StudioBook 15\" i7", price: 790000, img: "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=900&q=85", desc: "Desempenho fluido para design, programação, Excel avançado e multitarefa." },
     { id: "anc-pods", cat: "audio", badge: "Cancelamento ativo", name: "AirSound Pro ANC", price: 125000, img: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=900&q=85", desc: "Cancelamento ativo de ruído, modo transparência e estojo de carregamento sem fios." },
     { id: "watch-fit", cat: "audio", badge: "Smartwatch", name: "Chrono Watch Series 9", price: 185000, img: "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=900&q=85", desc: "Chamadas no pulso, monitorização de saúde, GPS e resistência à água." },
-    { id: "starter-kit", cat: "audio", badge: "Pack Poupança", name: "Kit Carregamento Rápido 65W + Capa", price: 48000, img: "https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?auto=format&fit=crop&w=900&q=85", desc: "Carregador GaN 65W USB-C, cabo reforçado e proteção magnética." },
+    { id: "starter-kit", cat: "audio", badge: "Pack Poupança", name: "Kit Carregamento Rápido 65W + Capa", price: 48000, img: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85", desc: "Carregador GaN 65W USB-C, cabo reforçado e proteção magnética." },
 ];
 
 const STAGE_ITEMS = [
