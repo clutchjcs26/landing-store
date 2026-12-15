@@ -22,30 +22,28 @@ const I18N = {
         "zone.z3": "Entrega: Mutamba / Ingombota",
         "zone.z4": "Entrega: Viana / Benfica",
         "zone.z5": "Recolha na Loja — Grátis",
-        "hero.pill": "Stock imediato em Luanda · Garantia oficial 12 meses",
-        "hero.title": "Tecnologia original com <em>entrega no mesmo dia.</em>",
-        "hero.lead": "Smartphones topo de gama, portáteis para criadores e acessórios selecionados. Adiciona ao carrinho e envia o pedido pronto no WhatsApp — pagamento na entrega ou TPA.",
-        "hero.ctaPrimary": "Explorar catálogo",
-        "hero.ctaSecondary": "Ver carrinho",
-        "hero.m1": "Entrega em Luanda",
-        "hero.m2Val": "12 meses",
-        "hero.m2": "Garantia selada",
-        "hero.m3": "Pagamento seguro",
+        "hero.from": "A PARTIR DE",
+        "hero.ctaPrimary": "Ver catálogo",
+        "hero.ctaSecondary": "Abrir Carrinho",
         "stage.stock": "Em stock",
-        "stage.add": "+ Carrinho",
-        "stage.t0": "Smartphone",
-        "stage.t1": "Portátil Pro",
-        "stage.t2": "Áudio ANC",
+        "stage.add": "+ Adicionar ao Carrinho",
+        "stage.t0": "Titanium",
+        "stage.t1": "UltraBook",
+        "stage.t2": "AirSound",
+        "stage.t3": "Chrono",
+        "glass.heading": "Destaques técnicos",
+        "statement.kicker": "100% ORIGINAL · GARANTIA 12 MESES · PAGAMENTO NA ENTREGA",
+        "statement.lines": '<span>TECNOLOGIA REAL</span><span class="fade-line">ENTREGUE EM 24 HORAS</span>',
         "cat.eyebrow": "Catálogo oficial",
         "cat.title": "Escolhe os teus <em>dispositivos.</em>",
-        "cat.sub": "Todos os equipamentos são selados de fábrica. Adiciona os artigos ao carrinho para gerar o pedido pronto no WhatsApp.",
+        "cat.sub": "Todos os equipamentos são selados de fábrica. Adiciona ao carrinho para gerar o pedido pronto no WhatsApp.",
         "filter.all": "Todos",
         "filter.laptops": "Portáteis",
         "filter.audio": "Áudio & Acessórios",
         "ben.eyebrow": "Porquê a TechZone",
         "ben.title": "Compra segura do clique <em>até à configuração.</em>",
         "ben.b1Title": "100% Originais & Selados",
-        "ben.b1Desc": "Equipamentos verificados por número de série com garantia oficial de 12 meses em Angola.",
+        "ben.b1Desc": "Equipamentos verificados por número de série com garantia oficial de 12 meses.",
         "ben.b2Title": "Entrega Express em Luanda",
         "ben.b2Desc": "Entregas no mesmo dia em Talatona, Maianga, Kilamba, Miramar e zonas centrais — com entrega grátis em pedidos qualificados.",
         "ben.b3Title": "Paga Só ao Receber",
@@ -59,7 +57,7 @@ const I18N = {
         "faq.q1": "Como funciona o pagamento em Luanda?",
         "faq.a1": "Podes pagar no ato da entrega em TPA (Multicaixa), Multicaixa Express, transferência bancária ou dinheiro, depois de conferires a caixa selada.",
         "faq.q2": "Quanto custa a entrega ao domicílio?",
-        "faq.a2": "Pedidos acima de 150.000 Kz têm entrega grátis em Luanda. Abaixo desse valor, a taxa fixa é de 5.000 Kz (ou recolha gratuita na loja em Talatona).",
+        "faq.a2": "Pedidos qualificados têm entrega grátis em Luanda, ou podes optar por recolha gratuita na nossa loja em Talatona.",
         "faq.q3": "Os equipamentos têm garantia real?",
         "faq.a3": "Sim. Todos os smartphones e portáteis incluem fatura e garantia de 12 meses contra defeitos de fabrico.",
         "footer.loc": "Talatona & Entregas em toda Luanda",
@@ -110,20 +108,18 @@ const I18N = {
         "zone.z3": "Delivery: Mutamba / Ingombota",
         "zone.z4": "Delivery: Viana / Benfica",
         "zone.z5": "Store Pickup (Talatona) — Free",
-        "hero.pill": "In stock in Luanda · Official 12-month warranty",
-        "hero.title": "Genuine tech with <em>same-day delivery.</em>",
-        "hero.lead": "Flagship smartphones, creator laptops, and curated accessories with transparent multi-currency pricing. Add to cart and confirm directly on WhatsApp.",
+        "hero.from": "STARTING FROM",
         "hero.ctaPrimary": "Browse catalog",
-        "hero.ctaSecondary": "View cart",
-        "hero.m1": "Luanda delivery",
-        "hero.m2Val": "12 months",
-        "hero.m2": "Sealed warranty",
-        "hero.m3": "Secure payment",
+        "hero.ctaSecondary": "Open Cart",
         "stage.stock": "In stock",
-        "stage.add": "+ Add to cart",
-        "stage.t0": "Smartphone",
-        "stage.t1": "Pro Laptop",
-        "stage.t2": "ANC Audio",
+        "stage.add": "+ Add to Cart",
+        "stage.t0": "Titanium",
+        "stage.t1": "UltraBook",
+        "stage.t2": "AirSound",
+        "stage.t3": "Chrono",
+        "glass.heading": "Key specifications",
+        "statement.kicker": "100% GENUINE · 12-MONTH WARRANTY · PAY ON DELIVERY",
+        "statement.lines": '<span>FLAGSHIP TECH</span><span class="fade-line">DELIVERED IN 24 HOURS</span>',
         "cat.eyebrow": "Official catalog",
         "cat.title": "Choose your <em>devices.</em>",
         "cat.sub": "Every device is factory-sealed. Add items to your cart to generate an instant WhatsApp order summary.",
@@ -133,7 +129,7 @@ const I18N = {
         "ben.eyebrow": "Why TechZone",
         "ben.title": "Safe shopping from click <em>to setup.</em>",
         "ben.b1Title": "100% Genuine & Sealed",
-        "ben.b1Desc": "Serial-verified devices backed by an official 12-month warranty in Angola.",
+        "ben.b1Desc": "Serial-verified devices backed by an official 12-month warranty.",
         "ben.b2Title": "Express Luanda Delivery",
         "ben.b2Desc": "Same-day dispatch to Talatona, Maianga, Kilamba, Miramar, and central zones — with free delivery on qualifying orders.",
         "ben.b3Title": "Pay on Delivery",
@@ -147,7 +143,7 @@ const I18N = {
         "faq.q1": "How does payment work in Luanda?",
         "faq.a1": "You can pay upon delivery via Multicaixa POS, Multicaixa Express, bank transfer, or cash after inspecting your sealed box.",
         "faq.q2": "How much does home delivery cost?",
-        "faq.a2": "Orders over 150.000 Kz qualify for free delivery in Luanda. Below that, flat delivery is 5.000 Kz (or free store pickup in Talatona).",
+        "faq.a2": "Qualifying orders receive free delivery in Luanda, or you can choose free store pickup in Talatona.",
         "faq.q3": "Do devices include a real warranty?",
         "faq.a3": "Yes. All smartphones and laptops come with an invoice and 12-month manufacturer defect warranty.",
         "footer.loc": "Talatona & Delivery across Luanda",
@@ -183,14 +179,15 @@ const PRODUCTS = [
     { id: "air-laptop", cat: "laptops", name: "UltraBook Pro 14\" M-Series", price: 1180000, img: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85", pt: { badge: "Para criadores", desc: "16GB RAM, SSD 512GB NVMe, bateria até 18h e corpo em alumínio." }, en: { badge: "For creators", desc: "16GB RAM, 512GB NVMe SSD, up to 18h battery, and aluminum unibody." } },
     { id: "work-laptop", cat: "laptops", name: "StudioBook 15\" i7", price: 790000, img: "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=900&q=85", pt: { badge: "Trabalho & Estudos", desc: "Desempenho fluido para design, programação, Excel avançado e multitarefa." }, en: { badge: "Work & Study", desc: "Smooth performance for design, coding, spreadsheets, and multitasking." } },
     { id: "anc-pods", cat: "audio", name: "AirSound Pro ANC", price: 125000, img: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=900&q=85", pt: { badge: "Cancelamento ativo", desc: "Cancelamento ativo de ruído, modo transparência e estojo sem fios." }, en: { badge: "Active ANC", desc: "Active noise cancellation, transparency mode, and wireless charging case." } },
-    { id: "watch-fit", cat: "audio", name: "Chrono Watch Series 9", price: 185000, img: "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=900&q=85", pt: { badge: "Smartwatch", desc: "Chamadas no pulso, monitorização de saúde, GPS e resistência à água." }, en: { badge: "Smartwatch", desc: "Wrist calls, health tracking, built-in GPS, and water resistance." } },
+    { id: "watch-fit", cat: "audio", name: "Chrono Watch Series 9", price: 185000, img: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85", pt: { badge: "Smartwatch", desc: "Chamadas no pulso, monitorização de saúde, GPS e resistência à água." }, en: { badge: "Smartwatch", desc: "Wrist calls, health tracking, built-in GPS, and water resistance." } },
     { id: "starter-kit", cat: "audio", name: "Kit 65W GaN + MagCase", price: 48000, img: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85", pt: { badge: "Pack Poupança", desc: "Carregador GaN 65W USB-C, cabo reforçado e proteção magnética." }, en: { badge: "Value Bundle", desc: "65W GaN USB-C fast charger, braided cable, and magnetic protection." } },
 ];
 
 const STAGE_ITEMS = [
-    { productId: "pro-phone", title: "Pro Titanium 256GB", priceAoa: 785000, accent: "#38bdf8", glow: "rgba(56, 189, 248, 0.24)", image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=85", pt: { label: "Lançamento", desc: "Câmara tripla profissional, ecrã OLED 120Hz e bateria para o dia inteiro." }, en: { label: "New release", desc: "Pro triple camera, 120Hz OLED display, and all-day battery life." } },
-    { productId: "air-laptop", title: "UltraBook Pro 14\"", priceAoa: 1180000, accent: "#a78bfa", glow: "rgba(167, 139, 250, 0.24)", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85", pt: { label: "Alta performance", desc: "Potência silenciosa com 16GB RAM e 512GB SSD para trabalhar de qualquer lugar." }, en: { label: "High performance", desc: "Silent power with 16GB RAM and 512GB SSD built for work anywhere." } },
-    { productId: "anc-pods", title: "AirSound Pro ANC", priceAoa: 125000, accent: "#34d399", glow: "rgba(52, 211, 153, 0.24)", image: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1200&q=85", pt: { label: "Som imersivo", desc: "Isolamento acústico premium e até 30 horas de autonomia com estojo." }, en: { label: "Immersive sound", desc: "Studio-grade acoustic isolation and up to 30 hours of listening time." } },
+    { productId: "pro-phone", word: "TITANIUM", title: "Pro Titanium 256GB", priceAoa: 785000, edge: "#071424", center: "#124572", accent: "#38bdf8", glow: "rgba(56, 189, 248, 0.36)", image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=85", pt: { eyebrow: "01 · FLAGSHIP 5G", tag: "LEVE. POTENTE. INCONFUNDÍVEL.", desc: "Câmara tripla profissional de 48MP, ecrã OLED 120Hz e acabamento aeroespacial em titânio.", chipTop: "120Hz OLED", chipBot: "Garantia 12 Meses", specs: ["Câmara 48MP ProRAW + Zoom 5x", "Bateria para o dia inteiro", "Selado com entrega em 24h"] }, en: { eyebrow: "01 · FLAGSHIP 5G", tag: "LIGHT. POWERFUL. ICONIC.", desc: "Pro 48MP triple camera, 120Hz OLED display, and aerospace-grade titanium frame.", chipTop: "120Hz OLED", chipBot: "12-Month Warranty", specs: ["48MP ProRAW Camera + 5x Zoom", "All-day smart battery", "Factory-sealed, 24h delivery"] } },
+    { productId: "air-laptop", word: "ULTRABOOK", title: "UltraBook Pro 14\"", priceAoa: 1180000, edge: "#130b24", center: "#3c1e72", accent: "#a78bfa", glow: "rgba(167, 139, 250, 0.36)", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85", pt: { eyebrow: "02 · PARA CRIADORES", tag: "SILENCIOSO. VELOZ. IMPARÁVEL.", desc: "16GB RAM, SSD 512GB NVMe e até 18 horas de autonomia num chassis ultrafino em alumínio.", chipTop: "16GB / 512GB SSD", chipBot: "Até 18h Bateria", specs: ["Ecrã Retina de alta fidelidade", "Arranque instantâneo NVMe", "Pronto para edição e código"] }, en: { eyebrow: "02 · FOR CREATORS", tag: "SILENT. FAST. UNSTOPPABLE.", desc: "16GB RAM, 512GB NVMe SSD, and up to 18-hour battery in an ultra-thin aluminum unibody.", chipTop: "16GB / 512GB SSD", chipBot: "Up to 18h Battery", specs: ["Color-accurate Retina display", "Instant NVMe performance", "Built for coding & creative work"] } },
+    { productId: "anc-pods", word: "AIRSOUND", title: "AirSound Pro ANC", priceAoa: 125000, edge: "#061a14", center: "#0f523d", accent: "#34d399", glow: "rgba(52, 211, 153, 0.36)", image: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1200&q=85", pt: { eyebrow: "03 · ÁUDIO ESPACIAL", tag: "SILÊNCIO PURO. GRAVES PROFUNDOS.", desc: "Cancelamento ativo de ruído adaptativo, modo transparência e até 30h com estojo sem fios.", chipTop: "ANC Adaptativo", chipBot: "30h Autonomia", specs: ["Isolamento acústico de estúdio", "Carregamento rápido USB-C", "Resistente a suor e salpicos"] }, en: { eyebrow: "03 · SPATIAL AUDIO", tag: "PURE SILENCE. DEEP BASS.", desc: "Adaptive active noise cancellation, transparency mode, and 30h wireless charging case.", chipTop: "Adaptive ANC", chipBot: "30h Listening", specs: ["Studio-grade noise isolation", "Fast USB-C charging", "Sweat & splash resistant"] } },
+    { productId: "watch-fit", word: "CHRONO", title: "Chrono Watch S9", priceAoa: 185000, edge: "#1f1106", center: "#63340d", accent: "#fb923c", glow: "rgba(251, 146, 60, 0.36)", image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85", pt: { eyebrow: "04 · SMARTWATCH GPS", tag: "RITMO. SAÚDE. PRECISÃO.", desc: "Chamadas direto no pulso, sensores cardíacos avançados, GPS integrado e vidro safira.", chipTop: "GPS + Chamadas", chipBot: "Resistente 50m", specs: ["Monitor cardíaco e sono 24h", "Ecrã sempre ativo 2000 nits", "Compatível com iOS e Android"] }, en: { eyebrow: "04 · GPS SMARTWATCH", tag: "RHYTHM. HEALTH. PRECISION.", desc: "Wrist calling, advanced heart sensors, built-in GPS, and scratch-resistant display.", chipTop: "GPS + Calls", chipBot: "50m Water Proof", specs: ["24h heart & sleep tracking", "2000-nit always-on display", "Works with iOS & Android"] } },
 ];
 
 const CURRENCIES = {
@@ -212,7 +209,7 @@ let imgSlot = "a";
 let currentFilter = "all";
 let toastTimer = null;
 
-function formatKz(n) {
+function formatMoney(n) {
     if (n === 0) return currentCurrency === "AOA" ? "0 Kz" : currentCurrency === "USD" ? "$0" : currentCurrency === "EUR" ? "€0" : "R$ 0";
     const cfg = CURRENCIES[currentCurrency] || CURRENCIES.AOA;
     return cfg.format(n / cfg.rate);
@@ -226,44 +223,76 @@ function showToast(msg) {
     toastTimer = setTimeout(() => toast.classList.remove("is-shown"), 2400);
 }
 
-const stageTabs = document.querySelectorAll(".stage-tab");
-function setStage(idx, swapImg = true) {
+const giantWordEl = document.getElementById("giant-word");
+const orbButtons = document.querySelectorAll(".orb-btn");
+
+function setStage(idx, animate = true) {
     activeStage = idx;
     const item = STAGE_ITEMS[idx];
     const copy = item[currentLang];
+    document.documentElement.style.setProperty("--hero-bg-edge", item.edge);
+    document.documentElement.style.setProperty("--hero-bg-center", item.center);
     document.documentElement.style.setProperty("--stage-accent", item.accent);
     document.documentElement.style.setProperty("--stage-glow", item.glow);
-    document.getElementById("stage-counter").textContent = `0${idx + 1} / 0${STAGE_ITEMS.length}`;
-    document.getElementById("stage-label").textContent = copy.label;
-    document.getElementById("stage-title").textContent = item.title;
-    document.getElementById("stage-desc").textContent = copy.desc;
-    document.getElementById("stage-price").textContent = formatKz(item.priceAoa);
 
-    const cur = imgSlot === "a" ? document.getElementById("stage-img-a") : document.getElementById("stage-img-b");
-    const next = imgSlot === "a" ? document.getElementById("stage-img-b") : document.getElementById("stage-img-a");
-    if (swapImg && cur.src !== item.image) {
+    if (animate && giantWordEl.textContent !== item.word) {
+        giantWordEl.classList.add("is-switching");
+        setTimeout(() => { giantWordEl.textContent = item.word; giantWordEl.classList.remove("is-switching"); }, 180);
+    } else {
+        giantWordEl.textContent = item.word;
+    }
+
+    document.getElementById("stage-eyebrow").textContent = copy.eyebrow;
+    document.getElementById("stage-title").textContent = item.title;
+    document.getElementById("stage-tagline").textContent = copy.tag;
+    document.getElementById("stage-desc").textContent = copy.desc;
+    document.getElementById("stage-price").textContent = formatMoney(item.priceAoa);
+    document.getElementById("chip-top").textContent = copy.chipTop;
+    document.getElementById("chip-bot").textContent = copy.chipBot;
+    document.getElementById("glass-counter").textContent = `0${idx + 1} / 0${STAGE_ITEMS.length}`;
+    document.getElementById("glass-specs").innerHTML = copy.specs.map((s) => `<li><span>✦</span><span>${s}</span></li>`).join("");
+
+    const cur = imgSlot === "a" ? document.getElementById("slide-a") : document.getElementById("slide-b");
+    const next = imgSlot === "a" ? document.getElementById("slide-b") : document.getElementById("slide-a");
+    if (animate && cur.src !== item.image) {
+        next.classList.remove("is-exiting", "is-active");
         next.src = item.image;
         next.alt = item.title;
         next.removeAttribute("aria-hidden");
-        next.classList.add("is-active");
+        void next.offsetWidth;
         cur.classList.remove("is-active");
+        cur.classList.add("is-exiting");
         cur.setAttribute("aria-hidden", "true");
+        next.classList.add("is-active");
         imgSlot = imgSlot === "a" ? "b" : "a";
+    } else {
+        cur.src = item.image;
+        cur.alt = item.title;
     }
 
-    stageTabs.forEach((t, i) => {
-        const on = i === idx;
-        t.classList.toggle("is-active", on);
-        t.setAttribute("aria-selected", String(on));
-    });
+    orbButtons.forEach((b, i) => { b.classList.toggle("is-active", i === idx); b.setAttribute("aria-selected", String(i === idx)); });
 }
 
-stageTabs.forEach((btn) => btn.addEventListener("click", () => setStage(Number(btn.dataset.stage))));
-document.getElementById("stage-add-btn").addEventListener("click", () => {
-    addToCart(STAGE_ITEMS[activeStage].productId);
-    openCart();
-});
+orbButtons.forEach((btn) => btn.addEventListener("click", () => setStage(Number(btn.dataset.stage), true)));
+document.getElementById("stage-add-btn").addEventListener("click", () => { addToCart(STAGE_ITEMS[activeStage].productId); openCart(); });
 
+/* Subtle 3D Pointer Tilt on Center Product Stage */
+const productStage = document.getElementById("product-stage");
+const heroSection = document.getElementById("hero");
+if (window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    heroSection.addEventListener("mousemove", (e) => {
+        const r = heroSection.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        productStage.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 7}deg)`;
+    });
+    heroSection.addEventListener("mouseleave", () => { productStage.style.transform = ""; });
+}
+
+const siteHeader = document.getElementById("top");
+window.addEventListener("scroll", () => siteHeader.classList.toggle("is-scrolled", window.scrollY > 24), { passive: true });
+
+/* Products Catalog */
 const productsGrid = document.getElementById("products-grid");
 
 function renderProducts() {
@@ -273,7 +302,7 @@ function renderProducts() {
         const hidden = currentFilter !== "all" && p.cat !== currentFilter;
         const qty = cart.get(p.id) || 0;
         return `
-            <article class="product-card${hidden ? " is-hidden" : ""}">
+            <article class="product-card spotlight-card${hidden ? " is-hidden" : ""}">
                 <div class="product-media">
                     <img src="${p.img}" alt="${p.name}" loading="lazy">
                     <span class="product-badge">${copy.badge}</span>
@@ -283,31 +312,30 @@ function renderProducts() {
                     <p>${copy.desc}</p>
                     <div class="product-foot">
                         <div class="product-price">
-                            <strong>${formatKz(p.price)}</strong>
+                            <strong>${formatMoney(p.price)}</strong>
                             <small>${dict.inStock}</small>
                         </div>
-                        <button type="button" class="add-cart-btn" data-add="${p.id}">
-                            ${qty > 0 ? dict.inCartBtn(qty) : dict.addBtn}
-                        </button>
+                        <button type="button" class="add-cart-btn" data-add="${p.id}">${qty > 0 ? dict.inCartBtn(qty) : dict.addBtn}</button>
                     </div>
                 </div>
             </article>
         `;
     }).join("");
 
-    productsGrid.querySelectorAll("[data-add]").forEach((btn) => {
-        btn.addEventListener("click", () => addToCart(btn.dataset.add));
+    productsGrid.querySelectorAll("[data-add]").forEach((btn) => btn.addEventListener("click", () => addToCart(btn.dataset.add)));
+    productsGrid.querySelectorAll(".spotlight-card").forEach((card) => {
+        card.addEventListener("mousemove", (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+            card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+        });
     });
 }
 
 document.querySelectorAll(".filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
         currentFilter = btn.dataset.filter;
-        document.querySelectorAll(".filter-btn").forEach((b) => {
-            const on = b === btn;
-            b.classList.toggle("is-active", on);
-            b.setAttribute("aria-pressed", String(on));
-        });
+        document.querySelectorAll(".filter-btn").forEach((b) => { b.classList.toggle("is-active", b === btn); b.setAttribute("aria-pressed", String(b === btn)); });
         renderProducts();
     });
 });
@@ -323,19 +351,14 @@ function addToCart(id) {
 
 function updateQty(id, delta) {
     const next = (cart.get(id) || 0) + delta;
-    if (next <= 0) cart.delete(id);
-    else cart.set(id, next);
+    if (next <= 0) cart.delete(id); else cart.set(id, next);
     renderCart();
     renderProducts();
 }
 
 function getTotals() {
-    let count = 0;
-    let subtotal = 0;
-    cart.forEach((qty, id) => {
-        const p = PRODUCTS.find((item) => item.id === id);
-        if (p) { count += qty; subtotal += p.price * qty; }
-    });
+    let count = 0; let subtotal = 0;
+    cart.forEach((qty, id) => { const p = PRODUCTS.find((i) => i.id === id); if (p) { count += qty; subtotal += p.price * qty; } });
     const zone = document.getElementById("checkout-zone").value;
     const isPickup = zone.startsWith("Recolha");
     const shipping = count === 0 || isPickup || subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE;
@@ -349,14 +372,14 @@ function renderCart() {
 
     document.getElementById("cart-badge").textContent = String(count);
     document.getElementById("cart-sub-count").textContent = dict.itemCount(count);
-    document.getElementById("cart-subtotal").textContent = formatKz(subtotal);
-    document.getElementById("cart-shipping").textContent = shipping === 0 ? dict.freeLabel : formatKz(shipping);
-    document.getElementById("cart-total").textContent = formatKz(total);
+    document.getElementById("cart-subtotal").textContent = formatMoney(subtotal);
+    document.getElementById("cart-shipping").textContent = shipping === 0 ? dict.freeLabel : formatMoney(shipping);
+    document.getElementById("cart-total").textContent = formatMoney(total);
 
     const banner = document.getElementById("delivery-banner");
     if (subtotal >= FREE_SHIPPING_THRESHOLD) banner.textContent = dict.bannerFree;
-    else if (count > 0) banner.textContent = dict.bannerLeft(formatKz(FREE_SHIPPING_THRESHOLD - subtotal));
-    else banner.textContent = dict.bannerDefault(formatKz(FREE_SHIPPING_THRESHOLD));
+    else if (count > 0) banner.textContent = dict.bannerLeft(formatMoney(FREE_SHIPPING_THRESHOLD - subtotal));
+    else banner.textContent = dict.bannerDefault(formatMoney(FREE_SHIPPING_THRESHOLD));
 
     if (count === 0) {
         itemsEl.innerHTML = `<div class="cart-empty"><strong>${dict.emptyTitle}</strong><span>${dict.emptyDesc}</span></div>`;
@@ -370,7 +393,7 @@ function renderCart() {
                 <img src="${p.img}" alt="${p.name}">
                 <div class="cart-row-info">
                     <h4>${p.name}</h4>
-                    <div class="cart-row-price">${formatKz(p.price * qty)}</div>
+                    <div class="cart-row-price">${formatMoney(p.price * qty)}</div>
                     <div class="cart-row-controls">
                         <div class="qty-box">
                             <button type="button" data-qty-dec="${p.id}" aria-label="-">−</button>
@@ -386,18 +409,14 @@ function renderCart() {
 
     itemsEl.querySelectorAll("[data-qty-dec]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.qtyDec, -1)));
     itemsEl.querySelectorAll("[data-qty-inc]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.qtyInc, 1)));
-    itemsEl.querySelectorAll("[data-remove]").forEach((b) => b.addEventListener("click", () => {
-        cart.delete(b.dataset.remove);
-        renderCart();
-        renderProducts();
-    }));
+    itemsEl.querySelectorAll("[data-remove]").forEach((b) => b.addEventListener("click", () => { cart.delete(b.dataset.remove); renderCart(); renderProducts(); }));
 }
 
 function setCurrency(cur, isUserAction = false) {
     if (!CURRENCIES[cur]) return;
     currentCurrency = cur;
     if (isUserAction) manualCurrency = true;
-    document.querySelectorAll("[data-currency-select]").forEach((sel) => { sel.value = cur; });
+    document.querySelectorAll("[data-currency-select]").forEach((s) => { s.value = cur; });
     renderProducts();
     renderCart();
     setStage(activeStage, false);
@@ -414,88 +433,36 @@ function setLanguage(lang, isUserClick = false) {
     const dict = I18N[lang];
     document.documentElement.lang = lang === "pt" ? "pt-AO" : "en";
     document.title = dict.pageTitle;
-
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.dataset.i18n;
-        if (dict[key]) el.textContent = dict[key];
-    });
-    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
-        const key = el.dataset.i18nHtml;
-        if (dict[key]) el.innerHTML = dict[key];
-    });
-    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-        const key = el.dataset.i18nPlaceholder;
-        if (dict[key]) el.setAttribute("placeholder", dict[key]);
-    });
-
+    document.querySelectorAll("[data-i18n]").forEach((el) => { if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n]; });
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => { if (dict[el.dataset.i18nHtml]) el.innerHTML = dict[el.dataset.i18nHtml]; });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { if (dict[el.dataset.i18nPlaceholder]) el.setAttribute("placeholder", dict[el.dataset.i18nPlaceholder]); });
     const specLink = document.getElementById("specialist-wa");
     if (specLink) specLink.href = `https://wa.me/244959863822?text=${encodeURIComponent(dict.waSpecialist)}`;
-
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-        const on = btn.dataset.lang === lang;
-        btn.classList.toggle("is-active", on);
-        btn.setAttribute("aria-pressed", String(on));
-    });
-
+    document.querySelectorAll(".lang-btn").forEach((b) => { b.classList.toggle("is-active", b.dataset.lang === lang); b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
     renderProducts();
     renderCart();
     setStage(activeStage, false);
-
     try { localStorage.setItem("techzone_lang", lang); } catch {}
 }
 
-document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => setLanguage(btn.dataset.lang, true));
-});
-document.querySelectorAll("[data-currency-select]").forEach((sel) => {
-    sel.addEventListener("change", () => setCurrency(sel.value, true));
-});
-
+document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", () => setLanguage(b.dataset.lang, true)));
+document.querySelectorAll("[data-currency-select]").forEach((s) => s.addEventListener("change", () => setCurrency(s.value, true)));
 document.getElementById("checkout-zone").addEventListener("change", renderCart);
 
 document.getElementById("checkout-form").addEventListener("submit", (e) => {
     e.preventDefault();
     const dict = I18N[currentLang];
-    const feedback = document.getElementById("checkout-feedback");
+    const fb = document.getElementById("checkout-feedback");
     const name = document.getElementById("checkout-name").value.trim();
-    const zoneOpt = document.getElementById("checkout-zone").selectedOptions[0];
-    const zoneLabel = zoneOpt ? zoneOpt.textContent : document.getElementById("checkout-zone").value;
+    const zoneLabel = document.getElementById("checkout-zone").selectedOptions[0].textContent;
     const { count, subtotal, shipping, total } = getTotals();
-
-    feedback.classList.remove("is-error");
-    if (count === 0) {
-        feedback.textContent = dict.errEmpty;
-        feedback.classList.add("is-error");
-        return;
-    }
-    if (!name) {
-        feedback.textContent = dict.errName;
-        feedback.classList.add("is-error");
-        document.getElementById("checkout-name").focus();
-        return;
-    }
-
-    const lines = Array.from(cart.entries()).map(([id, qty]) => {
-        const p = PRODUCTS.find((item) => item.id === id);
-        return `• ${qty}x ${p.name} — ${formatKz(p.price * qty)}`;
-    });
-
-    const message = [
-        dict.waOrderIntro,
-        "",
-        `${dict.waClient}: ${name}`,
-        `${dict.waZone}: ${zoneLabel}`,
-        "",
-        dict.waItems,
-        ...lines,
-        "",
-        `${dict.waSub}: ${formatKz(subtotal)}`,
-        `${dict.waShip}: ${shipping === 0 ? dict.freeLabel : formatKz(shipping)}`,
-        `TOTAL: ${formatKz(total)}`,
-    ].join("\n");
-
-    feedback.textContent = dict.okWa;
-    window.open(`https://wa.me/244959863822?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+    fb.classList.remove("is-error");
+    if (count === 0) { fb.textContent = dict.errEmpty; fb.classList.add("is-error"); return; }
+    if (!name) { fb.textContent = dict.errName; fb.classList.add("is-error"); document.getElementById("checkout-name").focus(); return; }
+    const lines = Array.from(cart.entries()).map(([id, qty]) => { const p = PRODUCTS.find((i) => i.id === id); return `• ${qty}x ${p.name} — ${formatMoney(p.price * qty)}`; });
+    const msg = [dict.waOrderIntro, "", `${dict.waClient}: ${name}`, `${dict.waZone}: ${zoneLabel}`, "", dict.waItems, ...lines, "", `${dict.waSub}: ${formatMoney(subtotal)}`, `${dict.waShip}: ${shipping === 0 ? dict.freeLabel : formatMoney(shipping)}`, `TOTAL: ${formatMoney(total)}`].join("\n");
+    fb.textContent = dict.okWa;
+    window.open(`https://wa.me/244959863822?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 });
 
 const cartDrawer = document.getElementById("cart-drawer");
@@ -503,55 +470,29 @@ const cartBackdrop = document.getElementById("cart-backdrop");
 const menuDrawer = document.getElementById("mobile-drawer");
 const menuBackdrop = document.getElementById("menu-backdrop");
 const menuToggle = document.getElementById("menu-toggle");
-
-function openCart() {
-    closeMenu();
-    cartDrawer.classList.add("is-open");
-    cartDrawer.setAttribute("aria-hidden", "false");
-    cartBackdrop.hidden = false;
-    requestAnimationFrame(() => cartBackdrop.classList.add("is-visible"));
-    document.body.classList.add("drawer-open");
-}
-
-function closeCart() {
-    cartDrawer.classList.remove("is-open");
-    cartDrawer.setAttribute("aria-hidden", "true");
-    cartBackdrop.classList.remove("is-visible");
-    document.body.classList.remove("drawer-open");
-    setTimeout(() => { if (!cartDrawer.classList.contains("is-open")) cartBackdrop.hidden = true; }, 220);
-}
-
-function openMenu() {
-    closeCart();
-    menuDrawer.classList.add("is-open");
-    menuDrawer.setAttribute("aria-hidden", "false");
-    menuBackdrop.hidden = false;
-    requestAnimationFrame(() => menuBackdrop.classList.add("is-visible"));
-    menuToggle.setAttribute("aria-expanded", "true");
-    document.body.classList.add("drawer-open");
-}
-
-function closeMenu() {
-    menuDrawer.classList.remove("is-open");
-    menuDrawer.setAttribute("aria-hidden", "true");
-    menuBackdrop.classList.remove("is-visible");
-    menuToggle.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("drawer-open");
-    setTimeout(() => { if (!menuDrawer.classList.contains("is-open")) menuBackdrop.hidden = true; }, 220);
-}
+function openCart() { closeMenu(); cartDrawer.classList.add("is-open"); cartDrawer.setAttribute("aria-hidden", "false"); cartBackdrop.hidden = false; requestAnimationFrame(() => cartBackdrop.classList.add("is-visible")); document.body.classList.add("drawer-open"); }
+function closeCart() { cartDrawer.classList.remove("is-open"); cartDrawer.setAttribute("aria-hidden", "true"); cartBackdrop.classList.remove("is-visible"); document.body.classList.remove("drawer-open"); setTimeout(() => { if (!cartDrawer.classList.contains("is-open")) cartBackdrop.hidden = true; }, 220); }
+function openMenu() { closeCart(); menuDrawer.classList.add("is-open"); menuDrawer.setAttribute("aria-hidden", "false"); menuBackdrop.hidden = false; requestAnimationFrame(() => menuBackdrop.classList.add("is-visible")); menuToggle.setAttribute("aria-expanded", "true"); document.body.classList.add("drawer-open"); }
+function closeMenu() { menuDrawer.classList.remove("is-open"); menuDrawer.setAttribute("aria-hidden", "true"); menuBackdrop.classList.remove("is-visible"); menuToggle.setAttribute("aria-expanded", "false"); document.body.classList.remove("drawer-open"); setTimeout(() => { if (!menuDrawer.classList.contains("is-open")) menuBackdrop.hidden = true; }, 220); }
 
 document.getElementById("cart-trigger").addEventListener("click", openCart);
-document.getElementById("hero-open-cart").addEventListener("click", openCart);
+document.getElementById("glass-open-cart").addEventListener("click", openCart);
 document.getElementById("mid-open-cart").addEventListener("click", openCart);
 document.getElementById("drawer-open-cart").addEventListener("click", openCart);
 document.getElementById("cart-close").addEventListener("click", closeCart);
 cartBackdrop.addEventListener("click", closeCart);
-
 menuToggle.addEventListener("click", openMenu);
 document.getElementById("menu-close").addEventListener("click", closeMenu);
 menuBackdrop.addEventListener("click", closeMenu);
 document.querySelectorAll("[data-menu-close]").forEach((el) => el.addEventListener("click", closeMenu));
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeCart(); closeMenu(); } });
+
+/* Scroll Reveal */
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const obs = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); obs.unobserve(en.target); } }); }, { threshold: 0.08 });
+    revealEls.forEach((el) => obs.observe(el));
+} else { revealEls.forEach((el) => el.classList.add("is-visible")); }
 
 try {
     const params = new URLSearchParams(window.location.search);
