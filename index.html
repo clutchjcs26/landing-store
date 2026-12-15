@@ -1,416 +1,303 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Shop TechZone for premium smartphones, laptops, accessories, expert support, fast delivery, and limited-time electronics deals."
-    />
-    <meta
-      name="keywords"
-      content="TechZone, electronics store, smartphones, laptops, accessories, gadgets, tech deals"
-    />
-    <meta name="author" content="TechZone" />
-    <meta property="og:title" content="TechZone | Premium Electronics Store" />
-    <meta
-      property="og:description"
-      content="Upgrade your everyday tech with curated devices, exclusive bundles, and expert support from TechZone."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="theme-color" content="#08111f" />
-    <title>TechZone | Premium Electronics Store</title>
-    <link rel="preconnect" href="https://images.unsplash.com" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ElectronicsStore",
-        "name": "TechZone",
-        "description": "Premium electronics store for smartphones, laptops, accessories, and expert tech support.",
-        "url": "https://example.com",
-        "telephone": "+1-800-555-0198",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "425 Innovation Avenue",
-          "addressLocality": "San Francisco",
-          "addressRegion": "CA",
-          "postalCode": "94105",
-          "addressCountry": "US"
-        },
-        "sameAs": [
-          "https://www.instagram.com",
-          "https://www.facebook.com",
-          "https://www.linkedin.com"
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechZone Luanda — Smartphones, portáteis e acessórios originais em Kz com entrega rápida em Luanda e pedido direto no WhatsApp.">
+    <meta name="theme-color" content="#080b12">
+    <title>TechZone Luanda | Tecnologia Premium &amp; Entrega Rápida</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230d1522'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='24' fill='%2338bdf8'%3ETZ%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="TechZone Luanda">
+                <span class="brand-mark" aria-hidden="true">TZ</span>
+                <span class="brand-text">
+                    <strong>TechZone</strong>
+                    <small>Luanda · Store</small>
+                </span>
+            </a>
 
-    <header class="site-header" data-header>
-      <nav class="nav shell" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="TechZone home">
-          <span class="brand-mark">TZ</span>
-          <span>TechZone</span>
-        </a>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#catalogo">Catálogo</a>
+                <a href="#vantagens">Garantia</a>
+                <a href="#entrega">Entregas</a>
+                <a href="#faq">Dúvidas</a>
+            </nav>
 
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+            <div class="header-actions">
+                <button type="button" class="cart-trigger" id="cart-trigger" aria-label="Abrir carrinho de compras">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span>Carrinho</span>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
 
-        <div class="nav-menu" data-nav-menu>
-          <a href="#products">Products</a>
-          <a href="#why-us">Why Us</a>
-          <a href="#best-sellers">Best Sellers</a>
-          <a href="#reviews">Reviews</a>
-          <a href="#faq">FAQ</a>
-          <a class="nav-cta" href="#contact">Get Deal</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
-      </nav>
     </header>
 
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="hero-grid shell">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">Limited summer upgrade event</p>
-            <h1 id="hero-title">Premium electronics, expert-picked for the way you live.</h1>
-            <p class="hero-text">
-              Save up to 35% on flagship smartphones, creator laptops, and everyday accessories with fast shipping and real support from TechZone specialists.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary" href="#best-sellers">Shop Best Sellers</a>
-              <a class="button secondary" href="#products">Explore Categories</a>
-            </div>
-            <div class="trust-row" aria-label="Store highlights">
-              <span>Free 2-day delivery</span>
-              <span>24-month warranty</span>
-              <span>4.9/5 customer rating</span>
-            </div>
-          </div>
-
-          <div class="hero-showcase reveal" aria-label="Featured TechZone offer">
-            <div class="deal-card">
-              <div>
-                <span class="deal-label">Today only</span>
-                <h2>Starter Bundle</h2>
-                <p>Phone, earbuds, case, and fast charger.</p>
-              </div>
-              <strong>$849</strong>
-            </div>
-            <img
-              src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=980&q=85"
-              alt="Premium smartphone and wireless accessories"
-            />
-            <div class="floating-stat">
-              <span>35%</span>
-              <small>off selected bundles</small>
-            </div>
-          </div>
+    <div class="overlay-backdrop" id="menu-backdrop" hidden></div>
+    <aside class="side-drawer side-drawer--nav" id="mobile-drawer" aria-label="Menu móvel" aria-hidden="true">
+        <div class="drawer-head">
+            <span class="brand">
+                <span class="brand-mark" aria-hidden="true">TZ</span>
+                <span class="brand-text"><strong>TechZone</strong><small>Luanda · Store</small></span>
+            </span>
+            <button type="button" class="icon-close" id="menu-close" aria-label="Fechar menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
         </div>
-      </section>
-
-      <section class="section shell" id="products" aria-labelledby="products-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Featured products</p>
-          <h2 id="products-title">Find your next essential device.</h2>
-          <p>Browse curated categories designed for work, play, travel, and the connected home.</p>
+        <nav class="drawer-links">
+            <a href="#catalogo" data-menu-close>Catálogo em Kz</a>
+            <a href="#vantagens" data-menu-close>Garantia &amp; Suporte</a>
+            <a href="#entrega" data-menu-close>Entregas em Luanda</a>
+            <a href="#faq" data-menu-close>Perguntas Frequentes</a>
+        </nav>
+        <div class="drawer-foot">
+            <button type="button" class="btn btn-whatsapp btn-block" id="drawer-open-cart">Abrir Carrinho</button>
         </div>
+    </aside>
 
-        <div class="category-grid">
-          <article class="category-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=85"
-              alt="Modern smartphone on a clean surface"
-            />
+    <!-- Functional Cart Drawer -->
+    <div class="overlay-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="side-drawer side-drawer--cart" id="cart-drawer" aria-label="Carrinho de compras" aria-hidden="true">
+        <div class="drawer-head">
             <div>
-              <span>From $499</span>
-              <h3>Smartphones</h3>
-              <p>Flagship cameras, all-day batteries, 5G performance, and trade-in offers.</p>
-              <a href="#contact" aria-label="Shop smartphones">Shop now</a>
+                <h2 class="cart-title">O Teu Carrinho</h2>
+                <small class="cart-sub" id="cart-sub-count">0 artigos selecionados</small>
             </div>
-          </article>
-
-          <article class="category-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
-              alt="Premium laptop on a desk"
-            />
-            <div>
-              <span>From $899</span>
-              <h3>Laptops</h3>
-              <p>Ultra-portable workstations, gaming power, and student-ready performance.</p>
-              <a href="#contact" aria-label="Shop laptops">Shop now</a>
-            </div>
-          </article>
-
-          <article class="category-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?auto=format&fit=crop&w=900&q=85"
-              alt="Wireless headphones and mobile accessories"
-            />
-            <div>
-              <span>From $29</span>
-              <h3>Accessories</h3>
-              <p>Chargers, audio, protection, docks, keyboards, and smart travel gear.</p>
-              <a href="#contact" aria-label="Shop accessories">Shop now</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section feature-band" id="why-us" aria-labelledby="why-title">
-        <div class="shell split">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Why buy from us</p>
-            <h2 id="why-title">A smarter electronics experience from cart to setup.</h2>
-            <p>TechZone combines premium inventory with helpful service so every purchase feels easy, informed, and protected.</p>
-          </div>
-          <div class="benefit-grid">
-            <article class="benefit reveal">
-              <span class="icon">01</span>
-              <h3>Certified products</h3>
-              <p>Every device is sourced from trusted brands and inspected before it ships.</p>
-            </article>
-            <article class="benefit reveal">
-              <span class="icon">02</span>
-              <h3>Fast fulfillment</h3>
-              <p>Same-day dispatch on in-stock orders plus tracked delivery updates.</p>
-            </article>
-            <article class="benefit reveal">
-              <span class="icon">03</span>
-              <h3>Real support</h3>
-              <p>Talk to specialists for setup help, comparisons, and warranty claims.</p>
-            </article>
-            <article class="benefit reveal">
-              <span class="icon">04</span>
-              <h3>Secure checkout</h3>
-              <p>Flexible payments, encrypted transactions, and simple returns.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section shell" id="best-sellers" aria-labelledby="sellers-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Best sellers</p>
-          <h2 id="sellers-title">Customer favorites moving fast.</h2>
-          <p>Top-rated tech with limited promotional pricing and bundle savings.</p>
+            <button type="button" class="icon-close" id="cart-close" aria-label="Fechar carrinho">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
         </div>
 
-        <div class="product-grid">
-          <article class="product-card reveal">
-            <span class="badge">Best value</span>
-            <img
-              src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=85"
-              alt="Flagship smartphone"
-            />
-            <div class="product-info">
-              <p>Smartphone</p>
-              <h3>Aura X Pro 256GB</h3>
-              <div class="rating" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9</span></div>
-              <div class="price-row"><strong>$899</strong><span>$1,099</span></div>
-              <button type="button" data-product="Aura X Pro 256GB">Add to Cart</button>
+        <div class="cart-body" id="cart-items"></div>
+
+        <form class="cart-checkout" id="checkout-form" novalidate>
+            <div class="delivery-banner" id="delivery-banner">Entrega grátis em Luanda acima de 150.000 Kz</div>
+
+            <div class="checkout-inputs">
+                <input type="text" name="customerName" id="checkout-name" placeholder="O teu nome" required autocomplete="name">
+                <select name="zone" id="checkout-zone" aria-label="Zona de entrega em Luanda">
+                    <option value="Talatona / Kilamba">Entrega: Talatona / Kilamba</option>
+                    <option value="Maianga / Alvalade / Miramar">Entrega: Maianga / Alvalade / Miramar</option>
+                    <option value="Mutamba / Ingombota">Entrega: Mutamba / Ingombota</option>
+                    <option value="Viana / Benfica">Entrega: Viana / Benfica</option>
+                    <option value="Recolha na Loja (Talatona)">Recolha na Loja — Grátis</option>
+                </select>
             </div>
-          </article>
 
-          <article class="product-card reveal">
-            <span class="badge">New arrival</span>
-            <img
-              src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=800&q=85"
-              alt="Slim performance laptop"
-            />
-            <div class="product-info">
-              <p>Laptop</p>
-              <h3>NebulaBook Air 14</h3>
-              <div class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8</span></div>
-              <div class="price-row"><strong>$1,249</strong><span>$1,499</span></div>
-              <button type="button" data-product="NebulaBook Air 14">Add to Cart</button>
+            <div class="cart-totals">
+                <div><span>Subtotal</span><strong id="cart-subtotal">0 Kz</strong></div>
+                <div><span>Entrega</span><strong id="cart-shipping">Grátis</strong></div>
+                <div class="grand-total"><span>Total</span><strong id="cart-total">0 Kz</strong></div>
             </div>
-          </article>
 
-          <article class="product-card reveal">
-            <span class="badge">Bundle deal</span>
-            <img
-              src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=85"
-              alt="Noise cancelling headphones"
-            />
-            <div class="product-info">
-              <p>Audio</p>
-              <h3>Pulse ANC Headphones</h3>
-              <div class="rating" aria-label="Rated 4.7 out of 5">★★★★★ <span>4.7</span></div>
-              <div class="price-row"><strong>$179</strong><span>$249</span></div>
-              <button type="button" data-product="Pulse ANC Headphones">Add to Cart</button>
-            </div>
-          </article>
+            <p class="checkout-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
 
-          <article class="product-card reveal">
-            <span class="badge">Top rated</span>
-            <img
-              src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=800&q=85"
-              alt="Smart watch on wrist"
-            />
-            <div class="product-info">
-              <p>Wearable</p>
-              <h3>CoreFit Smart Watch</h3>
-              <div class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8</span></div>
-              <div class="price-row"><strong>$229</strong><span>$319</span></div>
-              <button type="button" data-product="CoreFit Smart Watch">Add to Cart</button>
-            </div>
-          </article>
-        </div>
-      </section>
+            <button type="submit" class="btn btn-whatsapp btn-block" id="checkout-submit">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                <span>Finalizar Pedido no WhatsApp</span>
+            </button>
+        </form>
+    </aside>
 
-      <section class="section reviews-section" id="reviews" aria-labelledby="reviews-title">
-        <div class="shell">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Customer reviews</p>
-            <h2 id="reviews-title">Trusted by shoppers who expect more.</h2>
-            <p>From first-time buyers to power users, TechZone keeps the experience clear and reliable.</p>
-          </div>
+    <main>
+        <section class="hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="status-pill">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span>Stock imediato em Luanda · Garantia oficial 12 meses</span>
+                    </div>
 
-          <div class="review-grid">
-            <article class="review-card reveal">
-              <div class="review-top">
-                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="Portrait of Maya Chen" />
-                <div>
-                  <h3>Maya Chen</h3>
-                  <span>Verified buyer</span>
+                    <h1>Tecnologia original com <em>entrega no mesmo dia.</em></h1>
+
+                    <p class="hero-lead">
+                        Smartphones topo de gama, portáteis para criadores e acessórios selecionados em Kz. Adiciona ao carrinho e envia o pedido pronto no WhatsApp — pagamento na entrega ou TPA.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-whatsapp" href="#catalogo">Explorar catálogo</a>
+                        <button type="button" class="btn btn-outline" id="hero-open-cart">Ver carrinho</button>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div>
+                            <strong>24h</strong>
+                            <span>Entrega em Luanda</span>
+                        </div>
+                        <div>
+                            <strong>12 meses</strong>
+                            <span>Garantia selada</span>
+                        </div>
+                        <div>
+                            <strong>TPA / Cash</strong>
+                            <span>Pagamento seguro</span>
+                        </div>
+                    </div>
                 </div>
-              </div>
-              <p>"The comparison help was excellent. I got the right laptop for design work and it arrived the next morning."</p>
-            </article>
 
-            <article class="review-card reveal">
-              <div class="review-top">
-                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="Portrait of Daniel Brooks" />
-                <div>
-                  <h3>Daniel Brooks</h3>
-                  <span>Small business owner</span>
-                </div>
-              </div>
-              <p>"TechZone bundled our team phones, cases, and chargers at a better price than the big-box stores."</p>
-            </article>
+                <aside class="hero-stage" aria-label="Produtos em destaque">
+                    <div class="stage-card">
+                        <div class="stage-top">
+                            <span id="stage-counter">01 / 03</span>
+                            <span class="stage-label" id="stage-label">Lançamento</span>
+                        </div>
 
-            <article class="review-card reveal">
-              <div class="review-top">
-                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80" alt="Portrait of Sofia Patel" />
-                <div>
-                  <h3>Sofia Patel</h3>
-                  <span>Creator</span>
-                </div>
-              </div>
-              <p>"Clean checkout, transparent warranty, and the headphones were even better than expected."</p>
-            </article>
-          </div>
-        </div>
-      </section>
+                        <div class="stage-media">
+                            <img class="stage-img is-active" id="stage-img-a" src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=85" alt="Smartphone Pro Titanium 256GB">
+                            <img class="stage-img" id="stage-img-b" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85" alt="" aria-hidden="true">
+                            <div class="stage-scrim" aria-hidden="true"></div>
+                            <div class="stage-price-tag">
+                                <strong id="stage-price">785.000 Kz</strong>
+                                <span id="stage-stock">Em stock</span>
+                            </div>
+                        </div>
 
-      <section class="section shell faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-title">Questions before you upgrade?</h2>
-          <p>Quick answers about shipping, warranties, returns, and product support.</p>
-        </div>
+                        <div class="stage-info">
+                            <div>
+                                <h2 id="stage-title">Pro Titanium 256GB</h2>
+                                <p id="stage-desc">Câmara tripla profissional, ecrã OLED 120Hz e bateria para o dia inteiro.</p>
+                            </div>
+                            <button type="button" class="stage-add-btn" id="stage-add-btn">+ Carrinho</button>
+                        </div>
 
-        <div class="faq-list reveal">
-          <details>
-            <summary>Do you offer free shipping?</summary>
-            <p>Yes. Orders over $75 include free tracked delivery, and select deals qualify for free 2-day shipping.</p>
-          </details>
-          <details>
-            <summary>Are TechZone products covered by warranty?</summary>
-            <p>Most devices include a 24-month TechZone protection warranty alongside eligible manufacturer coverage.</p>
-          </details>
-          <details>
-            <summary>Can I get help choosing the right device?</summary>
-            <p>Yes. Our product specialists can compare devices by budget, use case, compatibility, and upgrade path.</p>
-          </details>
-          <details>
-            <summary>What is your return policy?</summary>
-            <p>You can return eligible items within 30 days in original condition. Our support team can help start the process.</p>
-          </details>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="shell contact-grid">
-          <div class="contact-copy reveal">
-            <p class="eyebrow">Contact TechZone</p>
-            <h2 id="contact-title">Ready to build your perfect tech setup?</h2>
-            <p>Tell us what you need and a TechZone specialist will send a tailored recommendation, availability, and current bundle pricing.</p>
-            <div class="contact-points">
-              <span>425 Innovation Avenue, San Francisco</span>
-              <span>hello@techzone.example</span>
-              <span>+1 (800) 555-0198</span>
+                        <div class="stage-tabs" role="tablist" aria-label="Alternar produto em destaque">
+                            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-stage="0">
+                                <span class="tab-dot" style="--dot:#38bdf8"></span>
+                                <span>Smartphone</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="1">
+                                <span class="tab-dot" style="--dot:#a78bfa"></span>
+                                <span>Portátil Pro</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="2">
+                                <span class="tab-dot" style="--dot:#34d399"></span>
+                                <span>Áudio ANC</span>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
             </div>
-          </div>
+        </section>
 
-          <form class="contact-form reveal" aria-label="Contact form" data-contact-form>
-            <label>
-              Full name
-              <input type="text" name="name" placeholder="Alex Morgan" required />
-            </label>
-            <label>
-              Email address
-              <input type="email" name="email" placeholder="alex@example.com" required />
-            </label>
-            <label>
-              What are you shopping for?
-              <select name="interest" required>
-                <option value="">Select a category</option>
-                <option>Smartphones</option>
-                <option>Laptops</option>
-                <option>Accessories</option>
-                <option>Business bundle</option>
-              </select>
-            </label>
-            <label>
-              Message
-              <textarea name="message" rows="4" placeholder="Tell us your budget, preferred brands, or must-have features."></textarea>
-            </label>
-            <button class="button primary" type="submit">Request Recommendation</button>
-            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
-          </form>
-        </div>
-      </section>
+        <section class="section catalog-section" id="catalogo">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Catálogo oficial</p>
+                        <h2>Escolhe os teus <em>dispositivos em Kz.</em></h2>
+                    </div>
+                    <p class="section-sub">Todos os equipamentos são selados de fábrica. Adiciona os artigos ao carrinho para gerar o pedido pronto no WhatsApp.</p>
+                </div>
 
-      <section class="final-cta" aria-labelledby="final-title">
-        <div class="shell final-inner reveal">
-          <p class="eyebrow">Upgrade before the deal ends</p>
-          <h2 id="final-title">Save on premium tech today with expert help included.</h2>
-          <a class="button primary" href="#contact">Claim Your Offer</a>
-        </div>
-      </section>
+                <div class="filter-bar">
+                    <div class="filter-pills" role="toolbar" aria-label="Filtrar produtos">
+                        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Todos</button>
+                        <button type="button" class="filter-btn" data-filter="smartphones" aria-pressed="false">Smartphones</button>
+                        <button type="button" class="filter-btn" data-filter="laptops" aria-pressed="false">Portáteis</button>
+                        <button type="button" class="filter-btn" data-filter="audio" aria-pressed="false">Áudio &amp; Acessórios</button>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="products-grid"></div>
+            </div>
+        </section>
+
+        <section class="section benefits-section" id="vantagens">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Porquê a TechZone</p>
+                        <h2>Compra segura do clique <em>até à configuração.</em></h2>
+                    </div>
+                </div>
+
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                        <span>01</span>
+                        <h3>100% Originais &amp; Selados</h3>
+                        <p>Equipamentos verificados por número de série com garantia oficial de 12 meses em Angola.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <span>02</span>
+                        <h3>Entrega Express em Luanda</h3>
+                        <p>Entregas no mesmo dia em Talatona, Maianga, Kilamba, Miramar e zonas centrais. Grátis acima de 150.000 Kz.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <span>03</span>
+                        <h3>Paga Só ao Receber</h3>
+                        <p>Confirma o equipamento na entrega e paga por Multicaixa Express, TPA móvel ou transferência.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section delivery-section" id="entrega">
+            <div class="container delivery-card">
+                <div>
+                    <p class="eyebrow">Apoio especializado</p>
+                    <h2>Precisas de ajuda para escolher o <em>melhor modelo?</em></h2>
+                    <p>Fala diretamente com a nossa equipa técnica no WhatsApp para comparar especificações, confirmar stock ou reservar recolha na loja.</p>
+                </div>
+                <div class="delivery-actions">
+                    <a class="btn btn-whatsapp" href="https://wa.me/244959863822?text=Ol%C3%A1%20TechZone%20Luanda!%20Gostaria%20de%20aconselhamento%20para%20escolher%20um%20equipamento." target="_blank" rel="noopener noreferrer">Falar com Especialista</a>
+                    <button type="button" class="btn btn-outline" id="mid-open-cart">Abrir Carrinho</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Dúvidas frequentes</p>
+                        <h2>Tudo claro antes de <em>encomendar.</em></h2>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <details open>
+                        <summary>Como funciona o pagamento em Luanda?</summary>
+                        <p>Podes pagar no ato da entrega em TPA (Multicaixa), Multicaixa Express, transferência bancária ou dinheiro, depois de conferires a caixa selada.</p>
+                    </details>
+                    <details>
+                        <summary>Quanto custa a entrega ao domicílio?</summary>
+                        <p>Pedidos acima de 150.000 Kz têm entrega grátis em Luanda. Abaixo desse valor, a taxa fixa é de 5.000 Kz (ou recolha gratuita na loja em Talatona).</p>
+                    </details>
+                    <details>
+                        <summary>Os equipamentos têm garantia real?</summary>
+                        <p>Sim. Todos os smartphones e portáteis incluem fatura e garantia de 12 meses contra defeitos de fabrico.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <footer class="site-footer">
-      <div class="shell footer-grid">
-        <a class="brand" href="#top" aria-label="TechZone home">
-          <span class="brand-mark">TZ</span>
-          <span>TechZone</span>
-        </a>
-        <p>Premium electronics, honest guidance, and support that stays with you.</p>
-        <div class="footer-links" aria-label="Footer navigation">
-          <a href="#products">Products</a>
-          <a href="#why-us">Service</a>
-          <a href="#contact">Contact</a>
+        <div class="container footer-inner">
+            <p><strong>TechZone Luanda</strong> · Talatona &amp; Entregas em toda Luanda</p>
+            <span>Demo criada por <a href="https://clutchjcs26.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Clutch.jcs Solutions</a> · WhatsApp +244 959 863 822</span>
         </div>
-      </div>
     </footer>
 
-    <div class="toast" role="status" aria-live="polite" data-toast></div>
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
