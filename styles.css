@@ -69,7 +69,14 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 }
 .lang-btn:hover { color: var(--ink); }
 .lang-btn.is-active { background: var(--ink); color: #080b12; }
-.lang-switch--drawer { justify-self: start; margin-bottom: 12px; }
+.lang-switch--drawer { justify-self: start; margin-bottom: 0; }
+.drawer-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.currency-select {
+    height: 36px; padding: 0 9px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line);
+    color: var(--ink); font-size: 12px; font-weight: 700; outline: none; cursor: pointer; flex-shrink: 0;
+}
+.currency-select option { background: #121926; color: var(--ink); }
 
 .cart-trigger {
     display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 13px;
@@ -319,10 +326,17 @@ h1 em, h2 em { font-style: italic; color: var(--stage-accent); transition: color
 }
 @media (max-width: 620px) {
     .cart-label-text, .brand-text small { display: none; }
-    .cart-trigger { padding: 0 10px; }
+    .header-inner { gap: 8px; padding-inline: 14px; }
+    .header-actions { gap: 6px; }
+    .header-actions .currency-select { padding: 0 6px; font-size: 11px; height: 34px; }
+    .cart-trigger { padding: 0 9px; height: 36px; }
+    .menu-toggle { width: 38px; height: 38px; }
     .hero-actions, .delivery-actions { flex-direction: column; align-items: stretch; width: 100%; }
     .hero-actions .btn, .delivery-actions .btn { width: 100%; }
     .products-grid, .benefits-grid { grid-template-columns: 1fr; }
     .stage-info { flex-direction: column; align-items: flex-start; }
     .stage-add-btn { width: 100%; }
+}
+@media (max-width: 440px) {
+    .brand-text { display: none; }
 }

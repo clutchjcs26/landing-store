@@ -6,7 +6,7 @@ const I18N = {
         "nav.delivery": "Entregas",
         "nav.faq": "Dúvidas",
         "header.cart": "Carrinho",
-        "drawer.catalog": "Catálogo em Kz",
+        "drawer.catalog": "Catálogo",
         "drawer.warranty": "Garantia & Suporte",
         "drawer.delivery": "Entregas em Luanda",
         "drawer.faq": "Perguntas Frequentes",
@@ -24,7 +24,7 @@ const I18N = {
         "zone.z5": "Recolha na Loja — Grátis",
         "hero.pill": "Stock imediato em Luanda · Garantia oficial 12 meses",
         "hero.title": "Tecnologia original com <em>entrega no mesmo dia.</em>",
-        "hero.lead": "Smartphones topo de gama, portáteis para criadores e acessórios selecionados em Kz. Adiciona ao carrinho e envia o pedido pronto no WhatsApp — pagamento na entrega ou TPA.",
+        "hero.lead": "Smartphones topo de gama, portáteis para criadores e acessórios selecionados. Adiciona ao carrinho e envia o pedido pronto no WhatsApp — pagamento na entrega ou TPA.",
         "hero.ctaPrimary": "Explorar catálogo",
         "hero.ctaSecondary": "Ver carrinho",
         "hero.m1": "Entrega em Luanda",
@@ -37,7 +37,7 @@ const I18N = {
         "stage.t1": "Portátil Pro",
         "stage.t2": "Áudio ANC",
         "cat.eyebrow": "Catálogo oficial",
-        "cat.title": "Escolhe os teus <em>dispositivos em Kz.</em>",
+        "cat.title": "Escolhe os teus <em>dispositivos.</em>",
         "cat.sub": "Todos os equipamentos são selados de fábrica. Adiciona os artigos ao carrinho para gerar o pedido pronto no WhatsApp.",
         "filter.all": "Todos",
         "filter.laptops": "Portáteis",
@@ -47,7 +47,7 @@ const I18N = {
         "ben.b1Title": "100% Originais & Selados",
         "ben.b1Desc": "Equipamentos verificados por número de série com garantia oficial de 12 meses em Angola.",
         "ben.b2Title": "Entrega Express em Luanda",
-        "ben.b2Desc": "Entregas no mesmo dia em Talatona, Maianga, Kilamba, Miramar e zonas centrais. Grátis acima de 150.000 Kz.",
+        "ben.b2Desc": "Entregas no mesmo dia em Talatona, Maianga, Kilamba, Miramar e zonas centrais — com entrega grátis em pedidos qualificados.",
         "ben.b3Title": "Paga Só ao Receber",
         "ben.b3Desc": "Confirma o equipamento na entrega e paga por Multicaixa Express, TPA móvel ou transferência.",
         "del.eyebrow": "Apoio especializado",
@@ -71,7 +71,7 @@ const I18N = {
         freeLabel: "Grátis",
         bannerFree: "✓ Parabéns! Tens entrega grátis em Luanda.",
         bannerLeft: (amt) => `Faltam ${amt} para entrega grátis (ou recolha grátis na loja).`,
-        bannerDefault: "Entrega grátis em Luanda acima de 150.000 Kz",
+        bannerDefault: (amt) => `Entrega grátis acima de ${amt}`,
         emptyTitle: "O teu carrinho está vazio",
         emptyDesc: "Escolhe um smartphone, portátil ou acessório no catálogo para começar.",
         removeLabel: "Remover",
@@ -94,7 +94,7 @@ const I18N = {
         "nav.delivery": "Delivery",
         "nav.faq": "FAQ",
         "header.cart": "Cart",
-        "drawer.catalog": "Catalog in Kz",
+        "drawer.catalog": "Catalog",
         "drawer.warranty": "Warranty & Support",
         "drawer.delivery": "Luanda Delivery",
         "drawer.faq": "FAQ",
@@ -112,7 +112,7 @@ const I18N = {
         "zone.z5": "Store Pickup (Talatona) — Free",
         "hero.pill": "In stock in Luanda · Official 12-month warranty",
         "hero.title": "Genuine tech with <em>same-day delivery.</em>",
-        "hero.lead": "Flagship smartphones, creator laptops, and curated accessories priced in Kz. Add to cart and send your ready-to-confirm order on WhatsApp — pay on delivery or via card.",
+        "hero.lead": "Flagship smartphones, creator laptops, and curated accessories with transparent multi-currency pricing. Add to cart and confirm directly on WhatsApp.",
         "hero.ctaPrimary": "Browse catalog",
         "hero.ctaSecondary": "View cart",
         "hero.m1": "Luanda delivery",
@@ -125,7 +125,7 @@ const I18N = {
         "stage.t1": "Pro Laptop",
         "stage.t2": "ANC Audio",
         "cat.eyebrow": "Official catalog",
-        "cat.title": "Choose your <em>devices in Kz.</em>",
+        "cat.title": "Choose your <em>devices.</em>",
         "cat.sub": "Every device is factory-sealed. Add items to your cart to generate an instant WhatsApp order summary.",
         "filter.all": "All",
         "filter.laptops": "Laptops",
@@ -135,7 +135,7 @@ const I18N = {
         "ben.b1Title": "100% Genuine & Sealed",
         "ben.b1Desc": "Serial-verified devices backed by an official 12-month warranty in Angola.",
         "ben.b2Title": "Express Luanda Delivery",
-        "ben.b2Desc": "Same-day dispatch to Talatona, Maianga, Kilamba, Miramar, and central zones. Free above 150.000 Kz.",
+        "ben.b2Desc": "Same-day dispatch to Talatona, Maianga, Kilamba, Miramar, and central zones — with free delivery on qualifying orders.",
         "ben.b3Title": "Pay on Delivery",
         "ben.b3Desc": "Inspect your sealed box on arrival and pay via Multicaixa Express, mobile POS, or transfer.",
         "del.eyebrow": "Tech specialists",
@@ -159,7 +159,7 @@ const I18N = {
         freeLabel: "Free",
         bannerFree: "✓ Great! You unlocked free delivery in Luanda.",
         bannerLeft: (amt) => `Add ${amt} more for free delivery (or pick up free in-store).`,
-        bannerDefault: "Free Luanda delivery on orders over 150.000 Kz",
+        bannerDefault: (amt) => `Free delivery on orders over ${amt}`,
         emptyTitle: "Your cart is empty",
         emptyDesc: "Pick a smartphone, laptop, or accessory from the catalog to get started.",
         removeLabel: "Remove",
@@ -188,23 +188,34 @@ const PRODUCTS = [
 ];
 
 const STAGE_ITEMS = [
-    { productId: "pro-phone", title: "Pro Titanium 256GB", price: "785.000 Kz", accent: "#38bdf8", glow: "rgba(56, 189, 248, 0.24)", image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=85", pt: { label: "Lançamento", desc: "Câmara tripla profissional, ecrã OLED 120Hz e bateria para o dia inteiro." }, en: { label: "New release", desc: "Pro triple camera, 120Hz OLED display, and all-day battery life." } },
-    { productId: "air-laptop", title: "UltraBook Pro 14\"", price: "1.180.000 Kz", accent: "#a78bfa", glow: "rgba(167, 139, 250, 0.24)", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85", pt: { label: "Alta performance", desc: "Potência silenciosa com 16GB RAM e 512GB SSD para trabalhar de qualquer lugar." }, en: { label: "High performance", desc: "Silent power with 16GB RAM and 512GB SSD built for work anywhere." } },
-    { productId: "anc-pods", title: "AirSound Pro ANC", price: "125.000 Kz", accent: "#34d399", glow: "rgba(52, 211, 153, 0.24)", image: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1200&q=85", pt: { label: "Som imersivo", desc: "Isolamento acústico premium e até 30 horas de autonomia com estojo." }, en: { label: "Immersive sound", desc: "Studio-grade acoustic isolation and up to 30 hours of listening time." } },
+    { productId: "pro-phone", title: "Pro Titanium 256GB", priceAoa: 785000, accent: "#38bdf8", glow: "rgba(56, 189, 248, 0.24)", image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=85", pt: { label: "Lançamento", desc: "Câmara tripla profissional, ecrã OLED 120Hz e bateria para o dia inteiro." }, en: { label: "New release", desc: "Pro triple camera, 120Hz OLED display, and all-day battery life." } },
+    { productId: "air-laptop", title: "UltraBook Pro 14\"", priceAoa: 1180000, accent: "#a78bfa", glow: "rgba(167, 139, 250, 0.24)", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85", pt: { label: "Alta performance", desc: "Potência silenciosa com 16GB RAM e 512GB SSD para trabalhar de qualquer lugar." }, en: { label: "High performance", desc: "Silent power with 16GB RAM and 512GB SSD built for work anywhere." } },
+    { productId: "anc-pods", title: "AirSound Pro ANC", priceAoa: 125000, accent: "#34d399", glow: "rgba(52, 211, 153, 0.24)", image: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1200&q=85", pt: { label: "Som imersivo", desc: "Isolamento acústico premium e até 30 horas de autonomia com estojo." }, en: { label: "Immersive sound", desc: "Studio-grade acoustic isolation and up to 30 hours of listening time." } },
 ];
+
+const CURRENCIES = {
+    AOA: { rate: 1, format: (v) => `${Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")} Kz` },
+    USD: { rate: 920, format: (v) => `$${Math.max(1, Math.round(v)).toLocaleString("en-US")}` },
+    EUR: { rate: 1000, format: (v) => `€${Math.max(1, Math.round(v)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+    BRL: { rate: 160, format: (v) => `R$ ${Math.max(5, Math.round(v / 5) * 5).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+};
 
 const FREE_SHIPPING_THRESHOLD = 150000;
 const SHIPPING_FEE = 5000;
 
 const cart = new Map();
 let currentLang = "pt";
+let currentCurrency = "AOA";
+let manualCurrency = false;
 let activeStage = 0;
 let imgSlot = "a";
 let currentFilter = "all";
 let toastTimer = null;
 
 function formatKz(n) {
-    return `${n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")} Kz`;
+    if (n === 0) return currentCurrency === "AOA" ? "0 Kz" : currentCurrency === "USD" ? "$0" : currentCurrency === "EUR" ? "€0" : "R$ 0";
+    const cfg = CURRENCIES[currentCurrency] || CURRENCIES.AOA;
+    return cfg.format(n / cfg.rate);
 }
 
 function showToast(msg) {
@@ -226,7 +237,7 @@ function setStage(idx, swapImg = true) {
     document.getElementById("stage-label").textContent = copy.label;
     document.getElementById("stage-title").textContent = item.title;
     document.getElementById("stage-desc").textContent = copy.desc;
-    document.getElementById("stage-price").textContent = item.price;
+    document.getElementById("stage-price").textContent = formatKz(item.priceAoa);
 
     const cur = imgSlot === "a" ? document.getElementById("stage-img-a") : document.getElementById("stage-img-b");
     const next = imgSlot === "a" ? document.getElementById("stage-img-b") : document.getElementById("stage-img-a");
@@ -345,7 +356,7 @@ function renderCart() {
     const banner = document.getElementById("delivery-banner");
     if (subtotal >= FREE_SHIPPING_THRESHOLD) banner.textContent = dict.bannerFree;
     else if (count > 0) banner.textContent = dict.bannerLeft(formatKz(FREE_SHIPPING_THRESHOLD - subtotal));
-    else banner.textContent = dict.bannerDefault;
+    else banner.textContent = dict.bannerDefault(formatKz(FREE_SHIPPING_THRESHOLD));
 
     if (count === 0) {
         itemsEl.innerHTML = `<div class="cart-empty"><strong>${dict.emptyTitle}</strong><span>${dict.emptyDesc}</span></div>`;
@@ -382,9 +393,24 @@ function renderCart() {
     }));
 }
 
-function setLanguage(lang) {
+function setCurrency(cur, isUserAction = false) {
+    if (!CURRENCIES[cur]) return;
+    currentCurrency = cur;
+    if (isUserAction) manualCurrency = true;
+    document.querySelectorAll("[data-currency-select]").forEach((sel) => { sel.value = cur; });
+    renderProducts();
+    renderCart();
+    setStage(activeStage, false);
+    try { localStorage.setItem("techzone_currency", cur); } catch {}
+}
+
+function setLanguage(lang, isUserClick = false) {
     if (!I18N[lang]) return;
     currentLang = lang;
+    if (isUserClick) {
+        if (lang === "en" && currentCurrency === "AOA") setCurrency("USD", false);
+        else if (lang === "pt" && !manualCurrency && currentCurrency === "USD") setCurrency("AOA", false);
+    }
     const dict = I18N[lang];
     document.documentElement.lang = lang === "pt" ? "pt-AO" : "en";
     document.title = dict.pageTitle;
@@ -419,7 +445,10 @@ function setLanguage(lang) {
 }
 
 document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+    btn.addEventListener("click", () => setLanguage(btn.dataset.lang, true));
+});
+document.querySelectorAll("[data-currency-select]").forEach((sel) => {
+    sel.addEventListener("change", () => setCurrency(sel.value, true));
 });
 
 document.getElementById("checkout-zone").addEventListener("change", renderCart);
@@ -525,8 +554,17 @@ document.querySelectorAll("[data-menu-close]").forEach((el) => el.addEventListen
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeCart(); closeMenu(); } });
 
 try {
+    const params = new URLSearchParams(window.location.search);
+    const pLang = (params.get("lang") || "").toLowerCase();
+    const pCur = (params.get("cur") || "").toUpperCase();
     const saved = localStorage.getItem("techzone_lang");
-    if (saved === "en" || saved === "pt") currentLang = saved;
+    const savedCur = localStorage.getItem("techzone_currency");
+    if (pLang === "en" || pLang === "pt") currentLang = pLang;
+    else if (saved === "en" || saved === "pt") currentLang = saved;
+    if (CURRENCIES[pCur]) { currentCurrency = pCur; manualCurrency = true; }
+    else if (CURRENCIES[savedCur]) currentCurrency = savedCur;
+    else if (currentLang === "en") currentCurrency = "USD";
 } catch {}
 
-setLanguage(currentLang);
+setCurrency(currentCurrency, false);
+setLanguage(currentLang, false);
