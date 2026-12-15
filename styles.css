@@ -57,10 +57,24 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 .main-nav a { color: var(--ink-soft); font-size: 14px; font-weight: 600; transition: color 180ms ease; }
 .main-nav a:hover { color: var(--stage-accent); }
 
-.header-actions { display: flex; align-items: center; gap: 10px; }
+.header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.lang-switch {
+    display: inline-flex; align-items: center; padding: 3px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line); flex-shrink: 0;
+}
+.lang-btn {
+    min-width: 30px; height: 28px; padding: 0 7px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted);
+    transition: background-color 180ms ease, color 180ms ease;
+}
+.lang-btn:hover { color: var(--ink); }
+.lang-btn.is-active { background: var(--ink); color: #080b12; }
+.lang-switch--drawer { justify-self: start; margin-bottom: 12px; }
+
 .cart-trigger {
-    display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 15px;
-    border-radius: 999px; background: var(--ink); color: #080b12; font-size: 13.5px; font-weight: 800;
+    display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 13px;
+    border-radius: 999px; background: var(--ink); color: #080b12; font-size: 13px; font-weight: 800;
+    white-space: nowrap; flex-shrink: 0;
     transition: transform 180ms ease, background-color 180ms ease;
 }
 .cart-trigger:hover { transform: translateY(-1px); background: var(--stage-accent); }
@@ -304,6 +318,8 @@ h1 em, h2 em { font-style: italic; color: var(--stage-accent); transition: color
     .menu-toggle { display: inline-flex; }
 }
 @media (max-width: 620px) {
+    .cart-label-text, .brand-text small { display: none; }
+    .cart-trigger { padding: 0 10px; }
     .hero-actions, .delivery-actions { flex-direction: column; align-items: stretch; width: 100%; }
     .hero-actions .btn, .delivery-actions .btn { width: 100%; }
     .products-grid, .benefits-grid { grid-template-columns: 1fr; }
