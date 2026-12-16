@@ -191,10 +191,10 @@ const STAGE_ITEMS = [
 ];
 
 const CURRENCIES = {
-    AOA: { rate: 1, format: (v) => `${Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")} Kz` },
-    USD: { rate: 920, format: (v) => `$${Math.max(1, Math.round(v)).toLocaleString("en-US")}` },
-    EUR: { rate: 1000, format: (v) => `€${Math.max(1, Math.round(v)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
-    BRL: { rate: 160, format: (v) => `R$ ${Math.max(5, Math.round(v / 5) * 5).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+    AOA: { rate: 1, convert: (v) => Math.round(v), fmt: (c) => `${c.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")} Kz` },
+    USD: { rate: 920, convert: (v) => (v === 0 ? 0 : Math.max(1, Math.round(v / 920))), fmt: (c) => `$${c.toLocaleString("en-US")}` },
+    EUR: { rate: 1000, convert: (v) => (v === 0 ? 0 : Math.max(1, Math.round(v / 1000))), fmt: (c) => `€${c.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+    BRL: { rate: 160, convert: (v) => (v === 0 ? 0 : Math.max(5, Math.round((v / 160) / 5) * 5)), fmt: (c) => `R$ ${c.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
 };
 
 const FREE_SHIPPING_THRESHOLD = 150000;
@@ -209,10 +209,16 @@ let imgSlot = "a";
 let currentFilter = "all";
 let toastTimer = null;
 
-function formatMoney(n) {
-    if (n === 0) return currentCurrency === "AOA" ? "0 Kz" : currentCurrency === "USD" ? "$0" : currentCurrency === "EUR" ? "€0" : "R$ 0";
+function convertMoney(aoa) {
     const cfg = CURRENCIES[currentCurrency] || CURRENCIES.AOA;
-    return cfg.format(n / cfg.rate);
+    return cfg.convert(aoa);
+}
+function formatConverted(converted) {
+    const cfg = CURRENCIES[currentCurrency] || CURRENCIES.AOA;
+    return cfg.fmt(converted);
+}
+function formatMoney(n) {
+    return formatConverted(convertMoney(n));
 }
 
 function showToast(msg) {
@@ -371,8 +377,8 @@ document.querySelectorAll(".filter-btn").forEach((btn) => {
         if (window.gsap && !reducedMotion) {
             gsap.fromTo(
                 ".product-card:not(.is-hidden)",
-                { y: 18, opacity: 0 },
-                { y: 0, opacity: 1, duration: 0.42, stagger: 0.05, ease: "power3.out", overwrite: "auto" }
+                { y: 10, opacity: 0.65 },
+                { y: 0, opacity: 1, duration: 0.26, stagger: 0.04, ease: "power2.out", overwrite: "auto" }
             );
         }
     });
@@ -398,24 +404,34 @@ function updateQty(id, delta) {
 }
 
 function getTotals() {
-    let count = 0; let subtotal = 0;
-    cart.forEach((qty, id) => { const p = PRODUCTS.find((i) => i.id === id); if (p) { count += qty; subtotal += p.price * qty; } });
+    let count = 0;
+    let subtotalAoa = 0;
+    let subtotalConv = 0;
+    cart.forEach((qty, id) => {
+        const p = PRODUCTS.find((i) => i.id === id);
+        if (p) {
+            count += qty;
+            subtotalAoa += p.price * qty;
+            subtotalConv += convertMoney(p.price * qty);
+        }
+    });
     const zone = document.getElementById("checkout-zone").value;
     const isPickup = zone.startsWith("Recolha");
-    const shipping = count === 0 || isPickup || subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE;
-    return { count, subtotal, shipping, total: subtotal + shipping };
+    const shippingAoa = count === 0 || isPickup || subtotalAoa >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE;
+    const shippingConv = shippingAoa === 0 ? 0 : convertMoney(shippingAoa);
+    return { count, subtotal: subtotalAoa, subtotalConv, shipping: shippingAoa, shippingConv, totalConv: subtotalConv + shippingConv };
 }
 
 function renderCart() {
     const dict = I18N[currentLang];
     const itemsEl = document.getElementById("cart-items");
-    const { count, subtotal, shipping, total } = getTotals();
+    const { count, subtotal, subtotalConv, shipping, shippingConv, totalConv } = getTotals();
 
     document.getElementById("cart-badge").textContent = String(count);
     document.getElementById("cart-sub-count").textContent = dict.itemCount(count);
-    document.getElementById("cart-subtotal").textContent = formatMoney(subtotal);
-    document.getElementById("cart-shipping").textContent = shipping === 0 ? dict.freeLabel : formatMoney(shipping);
-    document.getElementById("cart-total").textContent = formatMoney(total);
+    document.getElementById("cart-subtotal").textContent = formatConverted(subtotalConv);
+    document.getElementById("cart-shipping").textContent = shipping === 0 ? dict.freeLabel : formatConverted(shippingConv);
+    document.getElementById("cart-total").textContent = formatConverted(totalConv);
 
     const banner = document.getElementById("delivery-banner");
     if (subtotal >= FREE_SHIPPING_THRESHOLD) banner.textContent = dict.bannerFree;
@@ -496,12 +512,12 @@ document.getElementById("checkout-form").addEventListener("submit", (e) => {
     const fb = document.getElementById("checkout-feedback");
     const name = document.getElementById("checkout-name").value.trim();
     const zoneLabel = document.getElementById("checkout-zone").selectedOptions[0].textContent;
-    const { count, subtotal, shipping, total } = getTotals();
+    const { count, subtotalConv, shipping, shippingConv, totalConv } = getTotals();
     fb.classList.remove("is-error");
     if (count === 0) { fb.textContent = dict.errEmpty; fb.classList.add("is-error"); return; }
     if (!name) { fb.textContent = dict.errName; fb.classList.add("is-error"); document.getElementById("checkout-name").focus(); return; }
     const lines = Array.from(cart.entries()).map(([id, qty]) => { const p = PRODUCTS.find((i) => i.id === id); return `• ${qty}x ${p.name} — ${formatMoney(p.price * qty)}`; });
-    const msg = [dict.waOrderIntro, "", `${dict.waClient}: ${name}`, `${dict.waZone}: ${zoneLabel}`, "", dict.waItems, ...lines, "", `${dict.waSub}: ${formatMoney(subtotal)}`, `${dict.waShip}: ${shipping === 0 ? dict.freeLabel : formatMoney(shipping)}`, `TOTAL: ${formatMoney(total)}`].join("\n");
+    const msg = [dict.waOrderIntro, "", `${dict.waClient}: ${name}`, `${dict.waZone}: ${zoneLabel}`, "", dict.waItems, ...lines, "", `${dict.waSub}: ${formatConverted(subtotalConv)}`, `${dict.waShip}: ${shipping === 0 ? dict.freeLabel : formatConverted(shippingConv)}`, `TOTAL: ${formatConverted(totalConv)}`].join("\n");
     fb.textContent = dict.okWa;
     window.open(`https://wa.me/244959863822?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 });
@@ -527,6 +543,7 @@ document.getElementById("menu-close").addEventListener("click", closeMenu);
 menuBackdrop.addEventListener("click", closeMenu);
 document.querySelectorAll("[data-menu-close]").forEach((el) => el.addEventListener("click", closeMenu));
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeCart(); closeMenu(); } });
+window.addEventListener("resize", () => { if (window.innerWidth > 1040 && menuDrawer.classList.contains("is-open")) closeMenu(); });
 
 /* Scroll Reveal + Bulletproof Anchor Jump Reveal */
 const revealEls = Array.from(document.querySelectorAll(".reveal"));
@@ -547,7 +564,13 @@ if ("IntersectionObserver" in window && !reducedMotion) {
     const obs = new IntersectionObserver((entries) => { entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); obs.unobserve(en.target); } }); }, { threshold: 0.01, rootMargin: "0px 0px 40px 0px" });
     revealEls.forEach((el) => obs.observe(el));
 } else { revealEls.forEach((el) => el.classList.add("is-visible")); }
-document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener("click", () => revealUpTo(a.getAttribute("href"))));
+document.querySelectorAll('a[href^="#"]').forEach((a) => {
+    a.addEventListener("click", (e) => {
+        const hash = a.getAttribute("href");
+        if (hash === "#top") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+        revealUpTo(hash);
+    });
+});
 window.addEventListener("hashchange", () => revealUpTo(window.location.hash));
 
 try {
@@ -581,6 +604,13 @@ revealInView();
         document.querySelectorAll('a[href^="#"]').forEach((a) => {
             a.addEventListener("click", (e) => {
                 const hash = a.getAttribute("href");
+                if ((hash === "#top" || hash === "#hero") && lenis) {
+                    e.preventDefault();
+                    closeMenu();
+                    lenis.scrollTo(0, { duration: 0.85 });
+                    history.replaceState(null, "", "#hero");
+                    return;
+                }
                 const target = hash && hash !== "#" ? document.querySelector(hash) : null;
                 if (target && lenis) {
                     e.preventDefault();

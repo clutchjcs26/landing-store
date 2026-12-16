@@ -21,6 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+html.lenis, html.lenis body { height: auto; scroll-behavior: auto; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; overflow-x: clip; max-width: 100%; -webkit-font-smoothing: antialiased; }
 body.drawer-open { overflow: hidden; }
 a { color: inherit; text-decoration: none; }
@@ -264,7 +265,9 @@ body.drawer-open .toast { opacity: 0 !important; pointer-events: none; }
     .glass-banner-card { flex-direction: column; align-items: flex-start; }
     .section-head { flex-direction: column; align-items: flex-start; gap: 12px; }
 }
-@media (max-width: 760px) {
+section[id] { scroll-margin-top: 76px; }
+@media (min-width: 1041px) { .mobile-drawer, .menu-backdrop { display: none !important; } }
+@media (max-width: 1040px) {
     .main-nav { display: none; }
     .menu-toggle { display: inline-flex; }
 }
