@@ -29,6 +29,7 @@ button, input, select { font-family: inherit; }
 button { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--stage-accent); outline-offset: 3px; }
 .container { width: 100%; max-width: 1260px; margin-inline: auto; padding-inline: clamp(18px, 4vw, 48px); }
+.scroll-progress { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 80; background: var(--stage-accent); pointer-events: none; transition: background-color 400ms ease; }
 
 /* Header */
 .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 40; background: rgba(7,11,18,0.62); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(255,255,255,0.09); transition: background-color 240ms ease; }
@@ -44,7 +45,7 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 .main-nav a:hover { color: var(--stage-accent); }
 
 .header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-.currency-select { height: 36px; line-height: 1; padding: 0 10px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-size: 12px; font-weight: 700; outline: none; cursor: pointer; flex-shrink: 0; }
+.currency-select { height: 34px; line-height: normal; padding: 0 10px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-size: 12px; font-weight: 700; outline: none; cursor: pointer; flex-shrink: 0; }
 .currency-select option { background: #121926; color: #ffffff; }
 .lang-switch { display: inline-flex; align-items: center; padding: 3px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); flex-shrink: 0; }
 .lang-btn { min-width: 30px; height: 28px; padding: 0 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; color: rgba(255,255,255,0.72); }
@@ -173,7 +174,7 @@ h1, h2, h3 { margin-top: 0; font-weight: 400; }
 .orb-btn small { font-size: 11px; font-weight: 700; }
 
 /* Statement Band */
-.statement-band { background: #05070c; border-block: 1px solid var(--line); padding: clamp(54px, 7vw, 92px) 0; text-align: center; }
+.statement-band { background: #05070c; border-block: 1px solid var(--line); padding: clamp(54px, 7vw, 92px) 0; text-align: center; overflow: hidden; }
 .statement-kicker { margin: 0 0 14px; color: var(--stage-accent); font-size: 12px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
 .statement-display { display: flex; flex-direction: column; align-items: center; font-family: var(--font-cond); font-size: clamp(2.4rem, 8vw, 7rem); line-height: 0.94; text-transform: uppercase; color: #ffffff; }
 .statement-display .fade-line { background: linear-gradient(180deg, #ffffff 25%, rgba(255,255,255,0.28) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -196,8 +197,8 @@ h2 em { font-style: italic; color: var(--stage-accent); }
 .spotlight-card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(400px circle at var(--mx,50%) var(--my,50%), rgba(255,255,255,0.1), transparent 45%); transition: opacity 240ms ease; z-index: 2; }
 .spotlight-card:hover::before { opacity: 1; }
 
-.product-card { display: flex; flex-direction: column; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); transition: transform 240ms cubic-bezier(0.22,1,0.36,1), border-color 200ms ease; }
-.product-card:hover { transform: translateY(-5px); border-color: var(--stage-accent); }
+.product-card { display: flex; flex-direction: column; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); transform-style: preserve-3d; will-change: transform; transition: transform 240ms cubic-bezier(0.22,1,0.36,1), border-color 200ms ease, box-shadow 260ms ease; }
+.product-card:hover { border-color: var(--stage-accent); box-shadow: 0 24px 56px rgba(0, 0, 0, 0.42), 0 0 36px -14px var(--stage-glow); }
 .product-card.is-hidden { display: none; }
 .product-media { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: #0a0f18; }
 .product-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms cubic-bezier(0.22,1,0.36,1); }
@@ -219,8 +220,8 @@ h2 em { font-style: italic; color: var(--stage-accent); }
 
 /* Full-Bleed Glass Banner (Le Cercle style) */
 .glass-banner-section { position: relative; padding: clamp(64px, 8vw, 108px) 0; overflow: hidden; isolation: isolate; }
-.glass-banner-bg { position: absolute; inset: 0; z-index: -1; }
-.glass-banner-bg img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.45); }
+.glass-banner-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.glass-banner-bg img { width: 100%; height: 118%; object-fit: cover; filter: brightness(0.45); will-change: transform; }
 .glass-banner-scrim { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(7,11,18,0.9) 0%, rgba(12,24,42,0.75) 60%, rgba(7,11,18,0.88) 100%); }
 .glass-banner-card {
     display: flex; align-items: center; justify-content: space-between; gap: 28px;
